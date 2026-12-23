@@ -45,6 +45,14 @@ AddButton(Tab1o, {
     end
 })
 AddButton(Tab1o, {
+    Name = "realkid",
+    Callback = function()
+        loadstring(game:HttpGet(
+            "https://raw.githubusercontent.com/realkidhub/realkid/refs/heads/main/main.lua"
+        ))()
+    end
+})
+AddButton(Tab1o, {
     Name = "Quantum Onyx",
     Callback = function()
         loadstring(game:HttpGet(
@@ -52,8 +60,6 @@ AddButton(Tab1o, {
         ))()
     end
 })
-
-
 AddButton(Tab1o, {
     Name = "omg cần key",
     Callback = function()
@@ -126,7 +132,8 @@ AddButton(Tab4o, {
     Name = "anti afk",
     Callback = function() loadstring(game:HttpGet("https://raw.githubusercontent.com/hassanxzayn-lua/Anti-afk/main/antiafkbyhassanxzyn"))();  
     end
-})AddButton(Tab4o, {
+})
+AddButton(Tab4o, {
     Name = "aim",
     Callback = function() loadstring(game:HttpGet("https://raw.githubusercontent.com/DanielHubll/DanielHubll/refs/heads/main/Aimbot%20Mobile"))()
     end
