@@ -29,7 +29,7 @@ MinimizeButton({
 })
 
 -- TAB 1
-local Tab1o = MakeTab({Name = "Script"})
+local Tab1o = MakeTab({Name = "Script blox fruit"})
 
 AddButton(Tab1o, {
     Name = "Gravity Hub (Blox Fruits)",
